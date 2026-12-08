@@ -1,5 +1,5 @@
 <h1 align="center">Hi👋, I'm Julian Munguia</h1>
-💻 Information Technology @ CUE | Incoming MS CS @ Georgia Tech | Backend Engineer | Full-Stack Development | SWE | Machine Learning & AI
+💻 Information Technology @ CUE | Incoming MS CS @ Georgia Tech | Backend Engineer | Full-Stack Development | SWE | Machine Learning & Artificial Intelligence
 
 - 📫 How to reach me **julianmunguia04@gmail.com**
 
